@@ -1,0 +1,19 @@
+name: statsig_flutter
+description: Flutter wrapper for the Statsig SDK. Automatically collects device metadata using device_info_plus and package_info_plus.
+version: 1.0.0
+publish_to: 'none'
+homepage: https://statsig.com
+
+environment:
+  sdk: ">=3.0.0 <4.0.0"
+  flutter: ">=3.10.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  statsig:
+    git:
+      url: git@github.com:vulpeep/dart-sdk.git
+      ref: main
+  device_info_plus: ">=11.0.0 <14.0.0"
+  package_info_plus: ">=8.0.0 <11.0.0"
